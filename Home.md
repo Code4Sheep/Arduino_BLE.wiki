@@ -4,3 +4,5 @@ Special thanks to
 * adafruits [BME680](https://github.com/adafruit/Adafruit_BME680), [BNO08x](https://github.com/adafruit/Adafruit_CircuitPython_BNO08x) libraries
 * [tinygps++](https://github.com/mikalhart/TinyGPSPlus)
 * Khoi Hoang's [STM32 timer interrupt](https://github.com/khoih-prog/STM32_TimerInterrupt)
+
+these libraries where a massive help
